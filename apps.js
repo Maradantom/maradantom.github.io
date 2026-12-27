@@ -22,7 +22,11 @@ const APPS = [
     statut: "beta",
     version: "1.7",
     icone: "assets/icons/mydock.webp",
-    captures: [],
+    captures: [
+      { src: "assets/screenshots/mydock-survol.webp", largeur: 1376, hauteur: 860, alt: "Le dock au passage de la souris : l'icône de Messages s'agrandit et son nom s'affiche." },
+      { src: "assets/screenshots/mydock-complet.webp", largeur: 1376, hauteur: 860, alt: "Un dock complet : heure, météo, apps, musique, batterie et corbeille." },
+      { src: "assets/screenshots/mydock-reglages.webp", largeur: 1376, hauteur: 860, alt: "Les réglages : position, taille, agrandissement au survol, couleurs et transparence." },
+    ],
     fonctions: [
       "Apps et dossiers dans un même dock",
       "Widgets, dont la météo",
