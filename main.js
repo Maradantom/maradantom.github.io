@@ -16,7 +16,7 @@ const icone = (app) => app.icone
   : `<span class="icone provisoire" aria-hidden="true"></span>`;
 
 const image = (c, differe) =>
-  `<img src="${c.src}" width="${c.largeur}" height="${c.hauteur}" alt="${c.alt}"${differe ? ' loading="lazy"' : ""}>`;
+  `<img class="${c.hauteur > c.largeur ? "haute" : "large"}" src="${c.src}" width="${c.largeur}" height="${c.hauteur}" alt="${c.alt}"${differe ? ' loading="lazy"' : ""}>`;
 
 // Emplacement neutre tant qu'il n'y a pas de capture : simple contour d'appareil
 const provisoire = (app) =>

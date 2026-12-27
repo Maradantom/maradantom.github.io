@@ -212,6 +212,7 @@ h1 { font-size: clamp(2.5rem, 1.6rem + 3.9vw, 4.5rem); line-height: 1.05; letter
 }
 .captures:focus-visible { outline-offset: -3px; }
 .captures img { flex: none; width: auto; height: 480px; max-width: 100%; object-fit: contain; border-radius: 16px; scroll-snap-align: start; }
+.captures img.large { height: auto; width: min(560px, 100%); }
 .captures.vide { justify-content: center; padding-block: 40px; }
 .captures .paysage { width: min(400px, 100%); aspect-ratio: 16 / 10; border-radius: 12px; }
 .captures .portrait { width: 160px; aspect-ratio: 1 / 2; border-radius: 24px; }
@@ -244,7 +245,7 @@ h1 { font-size: clamp(2.5rem, 1.6rem + 3.9vw, 4.5rem); line-height: 1.05; letter
   .entete h2 { font-size: 28px; }
   .bouton { width: 100%; }
   .captures { margin-inline: -24px; padding: 24px; scroll-padding-inline: 24px; }
-  .captures img { height: 420px; }
+  .captures img.haute { height: 420px; }
 }
 
 /* ---------- Animations ---------- */

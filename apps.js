@@ -20,7 +20,7 @@ const APPS = [
     description: "Vos apps, vos dossiers et vos widgets dans un dock à votre goût. Si vous quittez l'app, le Dock d'Apple revient avec ses réglages d'origine.",
     plateforme: "Mac",
     statut: "beta",
-    version: "1.3",
+    version: "1.7",
     icone: "assets/icons/mydock.webp",
     captures: [],
     fonctions: [
@@ -48,8 +48,12 @@ const APPS = [
     description: "Une encoche interactive pour Mac.",
     plateforme: "Mac",
     statut: "bientot",
-    icone: null,
-    captures: [],
+    icone: "assets/icons/mynotch.webp",
+    captures: [
+      { src: "assets/screenshots/mynotch-outils.webp", largeur: 688, hauteur: 430, alt: "Onglet Outils ouvert dans l'encoche : veille, miroir, pipette, capture, et état du Mac." },
+      { src: "assets/screenshots/mynotch-fichiers.webp", largeur: 688, hauteur: 430, alt: "Onglet Fichiers : deux fichiers déposés dans l'encoche, prêts à envoyer par AirDrop." },
+      { src: "assets/screenshots/mynotch-minuteur.webp", largeur: 688, hauteur: 430, alt: "Onglet Minuteur, réglé sur 25 minutes." },
+    ],
   },
   {
     id: "mycam",
@@ -60,7 +64,11 @@ const APPS = [
     statut: "beta",
     version: "1.3",
     icone: "assets/icons/mycam.webp",
-    captures: [],
+    captures: [
+      { src: "assets/screenshots/mycam-reglages-photo.webp", largeur: 780, hauteur: 1696, alt: "Réglages photo : format, bracketing, retardateur, intervallomètre et aides à la visée." },
+      { src: "assets/screenshots/mycam-reglages-video.webp", largeur: 780, hauteur: 1696, alt: "Réglages vidéo : définition, couleur, codec, stabilisation et obturateur à 180°." },
+      { src: "assets/screenshots/mycam-lut.webp", largeur: 780, hauteur: 1696, alt: "Réglages des LUT : aperçu dans le viseur, incrustation et intensité." },
+    ],
     fonctions: [
       "Focus peaking, zebra et histogramme",
       "Vidéo en Apple Log",
