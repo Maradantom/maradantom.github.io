@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Nom du site : à changer seulement ici. La barre du haut et l'aperçu de partage le reprennent. -->
+  <title>Les apps de Tom</title>
+  <meta name="description" content="Les apps que je crée pour Mac, iPhone et le web. À découvrir et à installer.">
+  <link rel="canonical" href="https://maradantom.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://maradantom.github.io/">
+  <meta property="og:description" content="Les apps que je crée pour Mac, iPhone et le web. À découvrir et à installer.">
+  <meta property="og:image" content="https://maradantom.github.io/assets/partage.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Les apps que je crée.">
+  <meta property="og:locale" content="fr_FR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#F6F6F4" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0E0E10" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="barre">
+    <div class="contenu">
+      <a class="marque" href="./"></a>
+      <a class="lien" href="https://github.com/Maradantom">GitHub</a>
+    </div>
+  </header>
+
+  <main class="contenu">
+    <div class="intro">
+      <h1>Les apps que je crée.</h1>
+      <p>Pour Mac, iPhone et le web. Choisissez une app pour la découvrir et l'installer.</p>
+    </div>
+    <ul class="grille" id="grille"></ul>
+    <noscript><p>Activez JavaScript pour voir les apps, ou retrouvez-les sur <a href="https://github.com/Maradantom">GitHub</a>.</p></noscript>
+  </main>
+
+  <footer class="pied">
+    <div class="contenu">
+      <span>Tom Maradan</span>
+      <a class="lien" href="https://github.com/Maradantom">GitHub</a>
+    </div>
+  </footer>
+
+  <dialog id="popup" aria-labelledby="popup-nom" tabindex="-1">
+    <button class="fermer" type="button" aria-label="Fermer">
+      <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M3 3l10 10M13 3L3 13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    <div class="defile" id="popup-contenu"></div>
+  </dialog>
+
+  <script src="apps.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
