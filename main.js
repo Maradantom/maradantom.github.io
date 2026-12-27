@@ -81,7 +81,6 @@ function details(app) {
       ${app.fonctions ? section("Fonctions clés", `<ul>${app.fonctions.map((f) => `<li>${f}</li>`).join("")}</ul>`) : ""}
       ${app.etapes ? section("Installation", `<ol>${app.etapes.map((e) => `<li>${e}</li>`).join("")}</ol>${app.action.copie ? `<code>${app.action.copie.replace(/&/g, "&amp;")}</code>` : ""}`) : ""}
       ${app.configuration ? section("Configuration requise", `<p>${app.configuration}</p>`) : ""}
-      ${app.code ? `<a class="lien souligne" href="${app.code}">Voir le code sur GitHub</a>` : ""}
     </div>`;
 }
 

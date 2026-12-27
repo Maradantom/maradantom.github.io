@@ -10,7 +10,7 @@
   captures     la première sert de visuel sur la carte. Liste vide : emplacement provisoire.
   action       { texte, lien } pour ouvrir une adresse, ou
                { texte, copie, copieFaite } pour copier un texte à coller ailleurs
-  version, mention, fonctions, etapes, configuration, code : facultatifs
+  version, mention, fonctions, etapes, configuration : facultatifs
 */
 const APPS = [
   {
@@ -40,7 +40,6 @@ const APPS = [
       "Si le Mac propose d'installer les outils de développement, acceptez, attendez la fin, puis relancez la commande.",
     ],
     configuration: "macOS 14 ou plus récent, avec les outils de développement Apple (gratuits).",
-    code: "https://github.com/Maradantom/mydock",
   },
   {
     id: "mynotch",
@@ -80,7 +79,6 @@ const APPS = [
       "Installez l'app depuis cette source.",
     ],
     configuration: "iOS 18 ou plus récent. Avec un compte Apple gratuit, la signature est à renouveler tous les 7 jours depuis AltStore ou SideStore.",
-    code: "https://github.com/Maradantom/mycam",
   },
   {
     id: "flip7",
@@ -108,6 +106,5 @@ const APPS = [
       "Pour la garder sous la main, choisissez « Sur l'écran d'accueil » dans le menu Partager de l'iPhone.",
     ],
     configuration: "Un navigateur récent, sur téléphone ou ordinateur.",
-    code: "https://github.com/Maradantom/flip7",
   },
 ];
